@@ -1,0 +1,314 @@
+[
+  {
+    "model": "plain",
+    "beam_size": 1,
+    "image": "3385593926_d3e9c21170.jpg",
+    "caption": "A brown dog is running on the snow.",
+    "references": [
+      "The dogs are in the snow in front of a fence.",
+      "The dogs play on the snow.",
+      "Two brown dogs playfully fight in the snow.",
+      "Two brown dogs wrestle in the snow.",
+      "Two dogs playing in the snow."
+    ]
+  },
+  {
+    "model": "plain",
+    "beam_size": 1,
+    "image": "3482062809_3b694322c4.jpg",
+    "caption": "A group of people are walking on a sidewalk.",
+    "references": [
+      "A group of <unk> stand around as a lady puts her hand near the mouth of a statue.",
+      "A woman is making a statue <unk> to kiss her hand beside four boys at a bench.",
+      "A woman posing with a statue alongside a group of boys.",
+      "A woman with a backpack leans <unk> a statue while a group of boys sit on a bench talking.",
+      "Woman gets her hand <unk> by living statue street artist."
+    ]
+  },
+  {
+    "model": "plain",
+    "beam_size": 1,
+    "image": "3745451546_fc8ec70cbd.jpg",
+    "caption": "A man is riding a mountain on a mountain.",
+    "references": [
+      "A hiker <unk> a snowy hill.",
+      "A man reaches the top of a tall sand dune.",
+      "A person is hiking to the top of a hill.",
+      "A person walks up a white sandy hill against the blue sky.",
+      "The person is wearing shorts and climbing a gray sand hill under a blue sky."
+    ]
+  },
+  {
+    "model": "plain",
+    "beam_size": 1,
+    "image": "241347204_007d83e252.jpg",
+    "caption": "A football player in a red jersey is <unk> the ball.",
+    "references": [
+      "A football player in red and white is holding both hands up.",
+      "Football players gather around the <unk>.",
+      "Football players gathering to <unk> something to <unk> <unk>.",
+      "Oklahoma university football players in front of a crowd of sooners fans and next to three <unk>.",
+      "The red and white football team is talking with the <unk>."
+    ]
+  },
+  {
+    "model": "plain",
+    "beam_size": 1,
+    "image": "2647049174_0fb47cee2e.jpg",
+    "caption": "A little girl sitting on a wall.",
+    "references": [
+      "A child puts dirt into his mouth.",
+      "A little boy who is playing outdoors is <unk> dirt.",
+      "A small child <unk> and puts dirt into his mouth.",
+      "A toddler eats dirt.",
+      "The little boy wearing the blue shirt is putting dirt in his mouth."
+    ]
+  },
+  {
+    "model": "plain",
+    "beam_size": 1,
+    "image": "1131932671_c8d17751b3.jpg",
+    "caption": "A young boy is jumping on a bed.",
+    "references": [
+      "A boy is jumping on a bed.",
+      "A boy jumped up from the green bed.",
+      "A boy jumps from one bed to another.",
+      "A small child is jumping on a bed.",
+      "The boy in blue shorts is bouncing on the bed."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 1,
+    "image": "3385593926_d3e9c21170.jpg",
+    "caption": "A brown dog is running through the snow.",
+    "references": [
+      "The dogs are in the snow in front of a fence.",
+      "The dogs play on the snow.",
+      "Two brown dogs playfully fight in the snow.",
+      "Two brown dogs wrestle in the snow.",
+      "Two dogs playing in the snow."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 1,
+    "image": "3482062809_3b694322c4.jpg",
+    "caption": "Four people are standing on a wooden bench in front of a wooden pole.",
+    "references": [
+      "A group of <unk> stand around as a lady puts her hand near the mouth of a statue.",
+      "A woman is making a statue <unk> to kiss her hand beside four boys at a bench.",
+      "A woman posing with a statue alongside a group of boys.",
+      "A woman with a backpack leans <unk> a statue while a group of boys sit on a bench talking.",
+      "Woman gets her hand <unk> by living statue street artist."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 1,
+    "image": "3745451546_fc8ec70cbd.jpg",
+    "caption": "A man is standing on a mountain.",
+    "references": [
+      "A hiker <unk> a snowy hill.",
+      "A man reaches the top of a tall sand dune.",
+      "A person is hiking to the top of a hill.",
+      "A person walks up a white sandy hill against the blue sky.",
+      "The person is wearing shorts and climbing a gray sand hill under a blue sky."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 1,
+    "image": "241347204_007d83e252.jpg",
+    "caption": "A football player in a red uniform is running with a football.",
+    "references": [
+      "A football player in red and white is holding both hands up.",
+      "Football players gather around the <unk>.",
+      "Football players gathering to <unk> something to <unk> <unk>.",
+      "Oklahoma university football players in front of a crowd of sooners fans and next to three <unk>.",
+      "The red and white football team is talking with the <unk>."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 1,
+    "image": "2647049174_0fb47cee2e.jpg",
+    "caption": "A little boy is sitting on a wall.",
+    "references": [
+      "A child puts dirt into his mouth.",
+      "A little boy who is playing outdoors is <unk> dirt.",
+      "A small child <unk> and puts dirt into his mouth.",
+      "A toddler eats dirt.",
+      "The little boy wearing the blue shirt is putting dirt in his mouth."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 1,
+    "image": "1131932671_c8d17751b3.jpg",
+    "caption": "A young boy in a white shirt is jumping on a bed.",
+    "references": [
+      "A boy is jumping on a bed.",
+      "A boy jumped up from the green bed.",
+      "A boy jumps from one bed to another.",
+      "A small child is jumping on a bed.",
+      "The boy in blue shorts is bouncing on the bed."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 3,
+    "image": "3385593926_d3e9c21170.jpg",
+    "caption": "A brown dog is running through the snow.",
+    "references": [
+      "The dogs are in the snow in front of a fence.",
+      "The dogs play on the snow.",
+      "Two brown dogs playfully fight in the snow.",
+      "Two brown dogs wrestle in the snow.",
+      "Two dogs playing in the snow."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 3,
+    "image": "3482062809_3b694322c4.jpg",
+    "caption": "A group of people stand in front of a <unk>.",
+    "references": [
+      "A group of <unk> stand around as a lady puts her hand near the mouth of a statue.",
+      "A woman is making a statue <unk> to kiss her hand beside four boys at a bench.",
+      "A woman posing with a statue alongside a group of boys.",
+      "A woman with a backpack leans <unk> a statue while a group of boys sit on a bench talking.",
+      "Woman gets her hand <unk> by living statue street artist."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 3,
+    "image": "3745451546_fc8ec70cbd.jpg",
+    "caption": "A man is standing on a snowy mountain.",
+    "references": [
+      "A hiker <unk> a snowy hill.",
+      "A man reaches the top of a tall sand dune.",
+      "A person is hiking to the top of a hill.",
+      "A person walks up a white sandy hill against the blue sky.",
+      "The person is wearing shorts and climbing a gray sand hill under a blue sky."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 3,
+    "image": "241347204_007d83e252.jpg",
+    "caption": "A football player in the middle of a football game.",
+    "references": [
+      "A football player in red and white is holding both hands up.",
+      "Football players gather around the <unk>.",
+      "Football players gathering to <unk> something to <unk> <unk>.",
+      "Oklahoma university football players in front of a crowd of sooners fans and next to three <unk>.",
+      "The red and white football team is talking with the <unk>."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 3,
+    "image": "2647049174_0fb47cee2e.jpg",
+    "caption": "A little boy is sitting on a wall.",
+    "references": [
+      "A child puts dirt into his mouth.",
+      "A little boy who is playing outdoors is <unk> dirt.",
+      "A small child <unk> and puts dirt into his mouth.",
+      "A toddler eats dirt.",
+      "The little boy wearing the blue shirt is putting dirt in his mouth."
+    ]
+  },
+  {
+    "model": "attention",
+    "beam_size": 3,
+    "image": "1131932671_c8d17751b3.jpg",
+    "caption": "A young boy in a white shirt is jumping on a bed.",
+    "references": [
+      "A boy is jumping on a bed.",
+      "A boy jumped up from the green bed.",
+      "A boy jumps from one bed to another.",
+      "A small child is jumping on a bed.",
+      "The boy in blue shorts is bouncing on the bed."
+    ]
+  },
+  {
+    "model": "attention_flip",
+    "beam_size": 1,
+    "image": "3385593926_d3e9c21170.jpg",
+    "caption": "A large brown dog is playing with a small brown dog.",
+    "references": [
+      "The dogs are in the snow in front of a fence.",
+      "The dogs play on the snow.",
+      "Two brown dogs playfully fight in the snow.",
+      "Two brown dogs wrestle in the snow.",
+      "Two dogs playing in the snow."
+    ]
+  },
+  {
+    "model": "attention_flip",
+    "beam_size": 1,
+    "image": "3482062809_3b694322c4.jpg",
+    "caption": "A group of people are walking on a rail near a <unk>.",
+    "references": [
+      "A group of <unk> stand around as a lady puts her hand near the mouth of a statue.",
+      "A woman is making a statue <unk> to kiss her hand beside four boys at a bench.",
+      "A woman posing with a statue alongside a group of boys.",
+      "A woman with a backpack leans <unk> a statue while a group of boys sit on a bench talking.",
+      "Woman gets her hand <unk> by living statue street artist."
+    ]
+  },
+  {
+    "model": "attention_flip",
+    "beam_size": 1,
+    "image": "3745451546_fc8ec70cbd.jpg",
+    "caption": "A man is standing on a snowy hill.",
+    "references": [
+      "A hiker <unk> a snowy hill.",
+      "A man reaches the top of a tall sand dune.",
+      "A person is hiking to the top of a hill.",
+      "A person walks up a white sandy hill against the blue sky.",
+      "The person is wearing shorts and climbing a gray sand hill under a blue sky."
+    ]
+  },
+  {
+    "model": "attention_flip",
+    "beam_size": 1,
+    "image": "241347204_007d83e252.jpg",
+    "caption": "A football player in a white uniform is running by the player in a game.",
+    "references": [
+      "A football player in red and white is holding both hands up.",
+      "Football players gather around the <unk>.",
+      "Football players gathering to <unk> something to <unk> <unk>.",
+      "Oklahoma university football players in front of a crowd of sooners fans and next to three <unk>.",
+      "The red and white football team is talking with the <unk>."
+    ]
+  },
+  {
+    "model": "attention_flip",
+    "beam_size": 1,
+    "image": "2647049174_0fb47cee2e.jpg",
+    "caption": "A little boy is sitting on a wooden wall.",
+    "references": [
+      "A child puts dirt into his mouth.",
+      "A little boy who is playing outdoors is <unk> dirt.",
+      "A small child <unk> and puts dirt into his mouth.",
+      "A toddler eats dirt.",
+      "The little boy wearing the blue shirt is putting dirt in his mouth."
+    ]
+  },
+  {
+    "model": "attention_flip",
+    "beam_size": 1,
+    "image": "1131932671_c8d17751b3.jpg",
+    "caption": "A young boy in a yellow shirt is laying on a bed.",
+    "references": [
+      "A boy is jumping on a bed.",
+      "A boy jumped up from the green bed.",
+      "A boy jumps from one bed to another.",
+      "A small child is jumping on a bed.",
+      "The boy in blue shorts is bouncing on the bed."
+    ]
+  }
+]

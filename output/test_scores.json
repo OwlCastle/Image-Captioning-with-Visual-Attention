@@ -1,0 +1,30 @@
+[
+  {
+    "model": "plain",
+    "beam_size": 1,
+    "val_bleu4": 0.1968031392162513,
+    "best_epoch": 6,
+    "test_bleu4": 0.21053834064374627
+  },
+  {
+    "model": "attention",
+    "beam_size": 1,
+    "val_bleu4": 0.1969083801983245,
+    "best_epoch": 3,
+    "test_bleu4": 0.1985449639365165
+  },
+  {
+    "model": "attention",
+    "beam_size": 3,
+    "val_bleu4": 0.1969083801983245,
+    "best_epoch": 3,
+    "test_bleu4": 0.21978553484614644
+  },
+  {
+    "model": "attention_flip",
+    "beam_size": 1,
+    "val_bleu4": 0.19445749243145183,
+    "best_epoch": 3,
+    "test_bleu4": 0.19749994658893108
+  }
+]
